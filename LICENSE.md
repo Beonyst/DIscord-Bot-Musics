@@ -1,6 +1,6 @@
-[Русский](#russian) · **English**
-
 # MIT License
+
+[Русский](#russian) · **English**
 
 Copyright (c) 2026 Beonyst
 
