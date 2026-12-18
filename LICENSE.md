@@ -1,3 +1,5 @@
+[Русский](#russian) · **English**
+
 # MIT License
 
 Copyright (c) 2026 Beonyst
@@ -21,8 +23,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 END OF TERMS AND CONDITIONS
-
-[Русский](#russian) · **English**
 
 ---
 
