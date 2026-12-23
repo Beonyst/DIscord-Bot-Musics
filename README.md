@@ -6,7 +6,7 @@
 
 Музыкальный бот для голосовых каналов Discord. На каждом сервере своя очередь. Бот находит треки через yt-dlp и передаёт звук через FFmpeg. После перезапуска очереди сбрасываются.
 
-[Участие в проекте](CONTRIBUTING.md#russian) · [Правила общения](CODE_OF_CONDUCT.md#russian) · [Безопасность](SECURITY.md#russian) · [Лицензия MIT](LICENSE.md#russian)
+[Участие в проекте](CONTRIBUTING.md#russian) · [Правила общения](CODE_OF_CONDUCT.md#russian) · [Безопасность](SECURITY.md#russian) · [Лицензия MITNC-1.0](LICENSE.md#russian)
 
 ## Установка в Windows
 
@@ -73,7 +73,7 @@ DISCORD_TOKEN_2=YOUR_BOT_TOKEN
 
 A music bot for Discord voice channels. Each server has its own queue. The bot uses yt-dlp to find tracks and FFmpeg to stream audio. Queues reset on restart.
 
-[Contributing](CONTRIBUTING.md#english) · [Code of conduct](CODE_OF_CONDUCT.md#english) · [Security](SECURITY.md#english) · [MIT License](LICENSE.md#mit-license)
+[Contributing](CONTRIBUTING.md#english) · [Code of conduct](CODE_OF_CONDUCT.md#english) · [Security](SECURITY.md#english) · [MITNC-1.0 License](LICENSE.md#english)
 
 ## Install on Windows
 
